@@ -435,14 +435,14 @@ $total = count($rantings);
     <span class="sidebar-brand">SMART</span>
 
     <nav class="sidebar-nav">
-        <div class="nav-item" title="Dashboard"><i class="fas fa-th-large"></i></div>
-        <div class="nav-item" title="Kalender"><i class="fas fa-calendar-alt"></i></div>
-        <div class="nav-item active" title="Organisasi"><i class="fas fa-sitemap"></i></div>
-        <div class="nav-item" title="Keuangan"><i class="fas fa-wallet"></i></div>
-        <div class="nav-item" title="Inventaris"><i class="fas fa-boxes"></i></div>
+        <div class="nav-item" title="Dashboard"><i class="fa-solid fa-mosque"></i></div>
+        <div class="nav-item" title="Kalender"><i class="fa-solid fa-gauge-high"></i></div>
+        <div class="nav-item active" title="Organisasi"><i class="fa-solid fa-table-cells"></i></div>
+        <div class="nav-item" title="Keuangan"><i class="fa-solid fa-wallet"></i></div>
+        <div class="nav-item" title="Inventaris"><i class="fa-solid fa-calendar-days"></i></div>
     </nav>
 
-    <div class="sidebar-toggle"><i class="fas fa-chevron-right"></i></div>
+    <div class="sidebar-toggle"><i class="fa-solid fa-chevron-right"></i></div>
 </aside>
 
 <!-- MAIN -->

@@ -370,8 +370,8 @@ function statusClass($status) {
     <nav class="sidebar-nav">
         <a href="#" class="nav-item"><i class="fa-solid fa-gauge-high"></i></a>
         <a href="#" class="nav-item"><i class="fa-solid fa-table-cells"></i></a>
-        <a href="#" class="nav-item active"><i class="fa-solid fa-building"></i></a>
-        <a href="#" class="nav-item"><i class="fa-solid fa-piggy-bank"></i></a>
+        <a href="#" class="nav-item active"><i class="fa-solid fa-mosque"></i></a>
+        <a href="#" class="nav-item"><i class="fa-solid fa-wallet"></i></a>
         <a href="#" class="nav-item"><i class="fa-solid fa-calendar-days"></i></a>
     </nav>
     <div class="sidebar-toggle"><i class="fa-solid fa-chevron-right"></i></div>

@@ -14,46 +14,36 @@ class DashboardController extends Controller
 {
         public function index()
 {
-    $data = [
-        'jumlah_anggota' => 578,
-        'jumlah_aum' => 63,
-        'total_asset' => 'Rp72 Juta',
-        'jumlah_masjid' => 28,
-        'jumlah_sekolah' => 37,
-        'grafik_pertumbuhan_warga' => [
-            'dates' => ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep'],
-            'masuk' => [50, 70, 40, 90, 80, 100, 140, 120, 115],
-            'keluar' => [40, 50, 30, 70, 60, 80, 120, 90, 85],
-        ],
-        'rasio_guru_murid' => [
-            'guru' => 54,
-            'murid' => 218,
-        ],
-        'kegiatan_terdekat' => [
-            ['date' => 'Oct 7', 'title' => 'Gotong Royong Mingguan', 'desc' => 'Bersih-bersih masjid 07 Oktober 2023'],
-            ['date' => 'Apr 20', 'title' => 'Target Rutin Bulanan', 'desc' => 'Pengecekan absensi & evaluasi bulanan'],
-            ['date' => 'Sep 27', 'title' => 'Pengajian Mingguan', 'desc' => 'Kajian rutin di aula masjid'],
-        ],
-        'rasio_keaktifan_anggota' => [
-            'aktif' => 75,
-            'vakum' => 15,
-            'tidak_aktif' => 10,
-        ],
-        'grafik_jumlah_siswa' => [
-            'years' => ['2018', '2019', '2020', '2021', '2022', '2023', '2024'],
-            'smp' => [5, 10, 9, 15, 12, 18, 20],
-            'sma' => [10, 15, 13, 20, 24, 28, 30],
-            'smk' => [8, 12, 11, 17, 21, 23, 25],
-            'umum' => [3, 8, 7, 14, 10, 19, 22],
-        ],
-        'persentase_pencapaian' => 80,
-        'grafik_pemasukan_pengeluaran' => [
-            'months' => ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Aug', 'Sep'],
-            'pemasukan' => [6000000, 6500000, 7000000, 7500000, 8000000, 8500000, 9000000, 10000000, 11000000],
-            'pengeluaran' => [5000000, 5500000, 5600000, 5800000, 6000000, 6200000, 6300000, 6400000, 6500000],
-        ],
-    ];
+$jumlah_anggota = 578;
+$jumlah_aum = 63;
+$total_asset = "Rp72 Juta";
+$jumlah_masjid = 28;
+$jumlah_sekolah = 37;
 
-    return view('dashboard.index', compact('data'));
+$kegiatan = [
+    ["tanggal" => "Okt 2", "nama" => "GOTONG ROYONG MINGGUAN", "hari" => "Minggu, 12 Oktober 2025", "waktu" => "07.00 - 10.00 WIB", "tempat" => "Masjid Istiqomah", "warna" => "merah"],
+    ["tanggal" => "Sep 30", "nama" => "RAPAT RUTIN BULANAN", "hari" => "Minggu, 12 Oktober 2025", "waktu" => "07.00 - 10.00 WIB", "tempat" => "Meeting Room Hotel, Aston", "warna" => "biru"],
+    ["tanggal" => "Sep 27", "nama" => "PENGAJIAN MINGGUAN", "hari" => "Minggu, 12 Oktober 2025", "waktu" => "07.00 - 10.00 WIB", "tempat" => "Masjid Agung", "warna" => "hijau"],
+];
+
+$pertumbuhan_warga = [
+    "labels" => ["JAN","FEB","MAR","APR","MEI","JUN","JUL","AGT","SEP","OKT","NOV","DES"],
+    "bertambah" => [20,35,28,45,30,55,40,60,35,50,42,38],
+    "berkurang" => [10,15,12,18,20,10,15,12,8,20,10,14],
+];
+
+$siswa_per_tahun = [
+    "labels" => ["2020","2021","2022","2023","2024"],
+    "sman1" => [160,175,180,190,200],
+    "sman2" => [150,165,170,185,195],
+    "smkn1" => [130,145,160,175,185],
+    "smkn2" => [120,135,150,165,180],
+];
+
+$asset_data = [
+    "labels" => ["JAN","FEB","MAR","APR","MEI","JUN","JUL","AGT","SEP","OKT","NOV","DES"],
+    "pemasukan" => [15000000,20000000,18000000,25000000,30000000,28000000,35000000,40000000,38000000,45000000,42000000,50000000],
+    "pengeluaran" => [10000000,12000000,15000000,18000000,20000000,22000000,25000000,28000000,30000000,32000000,35000000,38000000],
+];
 }
 }
